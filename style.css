@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #fff;
+  color: #111;
+}
+
+span {
+  color: #111;
+  border-bottom: 3px solid #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.menu a {
+  color: #111;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: opacity 0.3s ease;
+}
+
+.menu a:hover {
+  opacity: 0.5;
+  text-decoration: underline;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 60px;
+  border-bottom: solid #eee;
+}
+
+.saudacao {
+  font-size: 16px;
+  color: #999;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 15px;
+}
+
+.cargo {
+  font-size: 24px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.hero-botoes {
+  display: flex;
+  gap: 20px;
+}
+
+.botao-primario {
+  display: inline-block;
+  background-color: #111;
+  color: #fff;
+  padding: 14px 28px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: opacity 0.3s ease;
+}
+
+.botao-primario:hover {
+  opacity: 0.8;
+}
+
+.botao-contato {
+  display: inline-block;
+  background-color: transparent;
+  color: #111;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 14px 28px;
+  text-decoration: none;
+  letter-spacing: 1px;
+  border: 2px solid #111;
+  transition: 0.3s ease;
+}
+
+.botao-contato:hover {
+  opacity: 0.8;
+  color: #fff;
+  background-color: #111;
+}
+
+.sobre {
+  padding: 80px 60px;
+}
+
+.sobre h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.sobre p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.Habilidades {
+  padding: 80px 60px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #eee;
+}
+
+.Habilidades h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.skills {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background-color: #111;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.skill:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.projetos {
+  padding: 80px 60px;
+  border-bottom: 1px solid #eee;
+}
+
+.projetos h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 1px solid #eee;
+  padding: 30px;
+  width: 300px;
+  transition: 0.3s ease;
+}
+
+.card:hover{
+    border: 1px solid #111;
+}
+
+.card h3{
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 18px;
+    color: #666;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card-tags{
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.tag{
+  background-color: #f0f0f0;
+  color: #111;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+}
+
+.card-link{
+  color: #111;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.card-link:hover{
+  opacity: 0.5;
+}
+
+.contato{
+  padding: 80px 60px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.contato h2{
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 80px;
+}
+
+.contato p{
+  color: #666;
+font-size: 24px;
+font-weight: 600;
+margin-bottom: 80px;
+letter-spacing: 1px;
+}
+
+.contato-link{
+  margin-top: 80px;
+}
+
+footer{
+  padding: 20px 60px;
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+}
